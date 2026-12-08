@@ -7,13 +7,15 @@ interface Props {
   title: string;
   intro?: string;
   image: ImageMetadata;
+  /** CSS object-position for the cover image, for example "50% 70%". */
+  position?: string;
 }
-const { title, intro, image } = Astro.props;
+const { title, intro, image, position } = Astro.props;
 ---
 
 <section class="page-hero">
   <div class="hero__media">
-    <Image src={image} alt="" width={1088} loading="eager" />
+    <Image src={image} alt="" width={1920} loading="eager" style={position ? `object-position:${position}` : undefined} />
   </div>
   <div class="hero__shade"></div>
   <div class="wrap page-hero__inner">

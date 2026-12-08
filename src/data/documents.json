@@ -1,20 +1,18 @@
 [
   {
     "title": "Estate Rules",
-    "description": "Rules for homeowners, lessees and residents of the estate.",
-    "file": "estate-rules.pdf",
-    "updated": "2024-12-05"
+    "file": "estate-rules.pdf"
   },
   {
     "title": "Building Rules",
-    "description": "Rules and regulations for new dwellings, alterations and additions.",
-    "file": "building-rules.pdf",
-    "updated": "2024-12-05"
+    "file": "building-rules.pdf"
+  },
+  {
+    "title": "Architectural Guidelines",
+    "file": "architectural-guidelines.pdf"
   },
   {
     "title": "Plots Masterplan",
-    "description": "Site masterplan showing the plots and the private nature area.",
-    "file": "plots-masterplan.pdf",
-    "updated": "2024-11"
+    "file": "plots-masterplan.pdf"
   }
 ]

@@ -2,43 +2,45 @@
 import { Image } from 'astro:assets';
 import Layout from '../layouts/Layout.astro';
 import Hero from '../components/Hero.astro';
+import land from '../assets/hero/daytime-land-lagoon-mouth.jpg';
 import estateImg from '../assets/hero/sunset-grassland-houses.jpg';
-import galleryImg from '../assets/hero/daytime-land-lagoon-mouth.jpg';
+import galleryImg from '../assets/hero/daytime-land-town.jpg';
 import documentsImg from '../assets/hero/sunset-track-mountains.jpg';
-import developersImg from '../assets/hero/daytime-land-town.jpg';
-import stripOne from '../assets/hero/sunset-track-houses.jpg';
-import stripTwo from '../assets/hero/daytime-land-town.jpg';
-import stripThree from '../assets/hero/sunset-lagoon-bush.jpg';
 
 // Draft copy for the design review. Nothing here is confirmed estate information.
 const tiles = [
-  { href: '/estate', title: 'The Estate', text: 'The setting, the plots and the building guidelines.', img: estateImg },
-  { href: '/gallery', title: 'Gallery', text: 'Photographs of the land and, soon, the homes.', img: galleryImg },
-  { href: '/documents', title: 'Documents', text: 'Estate rules, building rules and the plots masterplan.', img: documentsImg },
-  { href: '/developers', title: 'Developers', text: 'Who is building the estate and how to reach them.', img: developersImg },
+  { href: '/estate', title: 'The Estate', text: 'The setting, landscape and developer contact details', img: estateImg },
+  { href: '/gallery', title: 'Gallery', text: 'See photos of development underway and houses to come', img: galleryImg },
+  { href: '/documents', title: 'Documents', text: 'Site plan, estate rules, building guidelines and more', img: documentsImg },
 ];
 ---
 
-<Layout title="Home" description="Plett Lagoon Estate, a residential estate on the lagoon in Plettenberg Bay.">
+<Layout title="Home" description="Plett Lagoon Estate: an exclusive security estate of 41 freehold plots on the lagoon's edge in Poortjies, Plettenberg Bay.">
   <Hero />
 
   <section id="intro" class="band">
-    <div class="wrap split">
-      <h2 class="h-lg">Beside the lagoon in Plettenberg Bay</h2>
+    <div class="wrap intro">
+      <h2>A new estate right on the lagoon's edge, in and amongst Plett's beautiful coastal thicket.</h2>
       <div class="prose">
         <p class="lede">
-          Plett Lagoon Estate is a residential estate in Plettenberg Bay, set between the lagoon and the Garden Route coast.
+          Welcome to Plett Lagoon Estate, an exclusive, high-end security estate in the heart of Poortjies, Plettenberg Bay.
         </p>
         <p>
-          This website brings together photographs of the land, the estate documents and the developers' contact details.
+          With just 41 freehold plots, this boutique development offers a rare opportunity to live between lagoon, beach and unspoiled natural beauty, without compromising privacy, peace of mind or luxury.
         </p>
-        <p><span class="todo">[Final introduction to be written and approved]</span></p>
         <p><a class="link" href="/estate">Read about the estate</a></p>
       </div>
     </div>
   </section>
 
-  <section class="band band--alt">
+  <section class="land" aria-label="The land">
+    <Image src={land} alt="Aerial view of open land beside the lagoon mouth, with the sea and mountains beyond." width={1088} loading="lazy" />
+    <div class="wrap land__inner">
+      <p><a class="link" href="/gallery">See the gallery</a></p>
+    </div>
+  </section>
+
+  <section class="band">
     <div class="wrap">
       <div class="section-head">
         <h2 class="h-lg">Find your way around</h2>
@@ -59,25 +61,11 @@ const tiles = [
     </div>
   </section>
 
-  <section class="band">
-    <div class="wrap">
-      <div class="section-head">
-        <h2 class="h-lg">The land today</h2>
-        <a class="link" href="/gallery">See the whole gallery</a>
-      </div>
-      <div class="strip">
-        <a href="/gallery" tabindex="-1" aria-hidden="true"><Image src={stripOne} alt="" width={640} loading="lazy" /></a>
-        <a href="/gallery" tabindex="-1" aria-hidden="true"><Image src={stripTwo} alt="" width={640} loading="lazy" /></a>
-        <a href="/gallery" tabindex="-1" aria-hidden="true"><Image src={stripThree} alt="" width={640} loading="lazy" /></a>
-      </div>
-    </div>
-  </section>
-
-  <section class="band band--alt cta">
+  <section class="band cta">
     <div class="wrap">
       <h2 class="h-lg">Interested in the estate?</h2>
       <p class="lede">Speak to the developers about the plots, the building process and viewings.</p>
-      <a class="btn" href="/developers">Contact the developers</a>
+      <a class="btn" href="/estate#contact">Contact the developers</a>
     </div>
   </section>
 </Layout>

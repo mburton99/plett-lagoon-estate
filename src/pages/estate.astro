@@ -1,57 +1,193 @@
 ---
-import { Image } from 'astro:assets';
+import { Image, getImage } from 'astro:assets';
 import Layout from '../layouts/Layout.astro';
 import PageHero from '../components/PageHero.astro';
-import hero from '../assets/hero/sunset-grassland-houses.jpg';
-import side from '../assets/hero/daytime-land-lagoon-mouth.jpg';
-import side2 from '../assets/hero/sunset-track-houses.jpg';
+import { getTimeline } from '../lib/timeline';
+import estateCover from '../assets/estate/estate-cover.jpg';
+import contactGroups from '../data/contacts.json';
+import sitePlan from '../assets/estate/site-plan.jpg';
+import entrance1 from '../assets/estate/entrance-1.jpg';
+import entrance2 from '../assets/estate/entrance-2.jpg';
+import timber from '../assets/estate/precedent/timber-cladding.jpg';
+import slate from '../assets/estate/precedent/slate-paving.jpg';
+import grasses from '../assets/estate/precedent/grasses.jpg';
+import pebbles from '../assets/estate/precedent/pebbles.jpg';
+import water from '../assets/estate/precedent/water-reflection.jpg';
+import sand from '../assets/estate/precedent/beach-sand.jpg';
+
+// Draft layout and copy for the design review. Anything in [brackets] is not confirmed yet.
+const { milestones, progress } = getTimeline();
+const planFull = await getImage({ src: sitePlan, width: 3000 });
+
+const facts = [
+  { label: 'Plots', value: '41 freehold plots' },
+  { label: 'Location', value: 'Poortjies, Plettenberg Bay' },
+  { label: 'Security', value: '24 hour security' },
+  { label: 'Water', value: 'Direct lagoon access' },
+];
+
+const features = [
+  'Boutique estate',
+  'Exclusivity',
+  'Estate living',
+  'Seaside living',
+  'Direct lagoon access',
+  '24 hour security',
+  'Pet friendly',
+  'Eco friendly',
+  'Contemporary design',
+  'Natural aesthetic',
+];
+
+// Precedent images: mood and material references supplied by the architects. Low resolution, so keep them small.
+const materials = [
+  { src: timber, alt: 'Weathered vertical timber cladding above gravel and grass.' },
+  { src: slate, alt: 'Dark slate crazy paving with pale joints.' },
+  { src: grasses, alt: 'Soft feathery grasses beside a curved timber edge.' },
+  { src: pebbles, alt: 'Smooth pale river pebbles.' },
+  { src: water, alt: 'Green reflections on rippled water.' },
+  { src: sand, alt: 'A sand dollar on a beach with waves behind.' },
+];
+
+const telHref = (n: string) => 'tel:' + n.replace(/\s/g, '');
 ---
 
-<Layout title="The Estate" description="About Plett Lagoon Estate: the setting, the plots and the building guidelines.">
-  <PageHero title="A place by the water" intro="Plett Lagoon Estate in Plettenberg Bay." image={hero} />
+<Layout title="The Estate" description="About Plett Lagoon Estate: key features, location, site plan, gate and security, building timeline and contact details.">
+  <PageHero title="The Estate" intro="41 freehold plots on the lagoon's edge in Poortjies, Plettenberg Bay." image={estateCover} position="50% 72%" />
 
-  <section class="band">
-    <div class="wrap split split--even">
-      <Image class="photo" src={side} alt="Aerial view of open land beside the lagoon mouth, with the sea and mountains beyond." width={900} loading="lazy" />
-      <div class="stack prose">
-        <h2 class="h-lg" style="color:var(--fg)">The setting</h2>
-        <p>
-          The estate lies beside the lagoon in Plettenberg Bay. Open land, coastal bush and views of the water and the mountains
-          shape how it will be laid out.
-        </p>
-        <p><span class="todo">[Setting and location description to be written and approved]</span></p>
-      </div>
+  <section class="band band--tight" aria-label="At a glance">
+    <div class="wrap">
+      <dl class="facts">
+        {
+          facts.map((f) => (
+            <div>
+              <dt>{f.label}</dt>
+              <dd>{f.value}</dd>
+            </div>
+          ))
+        }
+      </dl>
     </div>
   </section>
 
-  <section class="band band--alt">
-    <div class="wrap split split--even split--flip">
-      <Image class="photo photo--arch" src={side2} alt="Aerial view of grassland crossed by a sandy track, with white houses and the lagoon at sunset." width={900} loading="lazy" />
-      <div class="stack prose">
-        <h2 class="h-lg" style="color:var(--surface-fg)">Plots and masterplan</h2>
-        <p>
-          The masterplan shows the plots and a private nature area. The current plan is available to download on the
-          Documents page.
-        </p>
-        <p><span class="todo">[Number of plots and plot sizes to be confirmed]</span></p>
-        <p><a class="link" href="/documents">Go to the documents</a></p>
-      </div>
-    </div>
-  </section>
-
-  <section class="band">
+  <section id="features" class="band band--tight-top">
     <div class="wrap split">
-      <h2 class="h-lg">Building on the estate</h2>
-      <div class="stack prose">
-        <p class="lede">
-          Every home follows the estate's building rules, so the estate keeps a consistent character.
-        </p>
-        <p>
-          The building rules cover new dwellings, alterations and additions. Read them before you plan a home, and speak to
-          the developers if you have questions.
-        </p>
-        <p><a class="link" href="/documents">Read the building rules</a></p>
+      <h2 class="h-lg">Life at Plett Lagoon Estate</h2>
+      <ul class="features">
+        {features.map((f) => <li>{f}</li>)}
+      </ul>
+    </div>
+  </section>
+
+  <section id="security" class="band band--dark">
+    <div class="wrap">
+      <div class="split">
+        <h2 class="h-lg">Gate entrance and security</h2>
+        <div class="stack prose">
+          <p class="lede">24 hour security, with a main entrance and gatehouse.</p>
+          <p><span class="todo">[Gatehouse, access control and security arrangements to be confirmed]</span></p>
+        </div>
       </div>
+      <div class="pair">
+        <figure>
+          <Image src={entrance1} alt="Architect's impression of the estate entrance: a green-roofed canopy over the road, with timber screens and the estate name on the gatehouse wall." width={1400} loading="lazy" />
+        </figure>
+        <figure>
+          <Image src={entrance2} alt="Architect's impression of the entrance seen from the garden, with a planted roof, timber slats and aloes in flower." width={1400} loading="lazy" />
+        </figure>
+      </div>
+      <p class="caption">The entrance. Architect's impressions, Beach Architects.</p>
+    </div>
+  </section>
+
+  <section id="site-plan" class="band">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 class="h-lg">Site plan</h2>
+        <a class="link" href={planFull.src} target="_blank" rel="noopener">Open full size</a>
+      </div>
+      <div class="plan" tabindex="0" role="region" aria-label="Site development plan, scrolls sideways on small screens">
+        <Image src={sitePlan} alt="Site development plan: numbered plots along the access road, the main entrance and gatehouse, pedestrian gates to the private nature area, and the lagoon shoreline." width={2400} loading="lazy" />
+      </div>
+      <p class="caption">
+        Site development plan by Beach Architects. House plans shown are indicative of building forms only.
+        <span class="todo">[Confirm this is the current plan before launch]</span>
+      </p>
+    </div>
+  </section>
+
+  <section id="design" class="band band--ruled">
+    <div class="wrap">
+      <div class="split">
+        <h2 class="h-lg">Contemporary design, natural aesthetic</h2>
+        <div class="stack prose">
+          <p class="lede">Homes are built from natural timber, stone and concrete, set in coastal planting.</p>
+          <p><span class="todo">[Design approach to be confirmed with the architects]</span></p>
+        </div>
+      </div>
+      <ul class="materials">
+        {
+          materials.map((m) => (
+            <li>
+              <Image src={m.src} alt={m.alt} width={480} loading="lazy" />
+            </li>
+          ))
+        }
+      </ul>
+      <p class="caption">
+        Precedent images: the materials and landscape the design guidelines draw on, not photographs of the estate.
+        <span class="todo">[Confirm image rights]</span>
+      </p>
+    </div>
+  </section>
+
+  <section id="timeline" class="band band--dark">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 class="h-lg">Building timeline</h2>
+        <p class="small"><span class="todo">[Milestones, dates and progress to be confirmed]</span></p>
+      </div>
+      <ol class="timeline" style={`--n:${milestones.length};--p:${progress}`}>
+        {
+          milestones.map((m) => (
+            <li class={`milestone milestone--${m.status}`} aria-current={m.status === 'current' ? 'step' : undefined}>
+              <span class="milestone__dot" aria-hidden="true"></span>
+              <span class="milestone__title">{m.title}</span>
+              <span class="milestone__date">{m.date}</span>
+              <span class="sr-only">{m.status === 'done' ? 'Completed' : m.status === 'current' ? 'Under way' : 'Still to come'}</span>
+            </li>
+          ))
+        }
+      </ol>
+    </div>
+  </section>
+
+  <section id="contact" class="band">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 class="h-lg">Get in touch</h2>
+      </div>
+      {
+        contactGroups.map((g) => (
+          <div class="contact-group">
+            <h3 class="h-md">{g.group}</h3>
+            <ul class="cards">
+              {g.people.map((c) => (
+                <li class="card">
+                  <h4 class="h-md">{c.name}</h4>
+                  <dl>
+                    <dt>Phone</dt>
+                    <dd>{c.phone ? <a href={telHref(c.phone)}>{c.phone}</a> : <span class="todo">[Phone number]</span>}</dd>
+                    <dt>Email</dt>
+                    <dd>{c.email ? <a href={`mailto:${c.email}`}>{c.email}</a> : <span class="todo">[Email address]</span>}</dd>
+                  </dl>
+                </li>
+              ))}
+            </ul>
+          </div>
+        ))
+      }
+      <p style="margin-top:40px"><span class="todo">[Sales office address and opening hours to be confirmed]</span></p>
     </div>
   </section>
 </Layout>

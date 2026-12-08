@@ -30,29 +30,26 @@ Delete the file from `src/assets/gallery/` **and** its entry from `src/data/gall
 
 ## Add a new document
 1. Put the PDF in `public/documents/`.
-2. Add an entry to `src/data/documents.json`:
+2. Add an entry to `src/data/documents.json`. The title is the name shown on the Documents page, and it is the link people click to download:
    ```json
    {
      "title": "Estate Rules",
-     "description": "Rules for living at Plett Lagoon Estate.",
-     "file": "estate-rules.pdf",
-     "updated": "2026-12-01"
+     "file": "estate-rules.pdf"
    }
    ```
 3. Commit and push.
 
-The `updated` date is written `2026-12-31`. If only the month is known, write `2026-12` and the site shows "December 2026". The date appears under the Download button, not in the title.
+Documents appear in the order they are listed in the file. No date is shown on the site.
 
 ## Replace a document
 1. Overwrite the PDF in `public/documents/` using the same file name.
-2. Change the `updated` date in `documents.json` to today.
-3. Commit and push. The download link stays the same.
+2. Commit and push. The download link stays the same.
 
 ## Remove a document
 Delete its entry from `documents.json` and delete the PDF, then commit and push.
 
 ## If the build fails
-The error message says what is wrong, for example a file name in `documents.json` that does not match a PDF, or a date that is not written like 2026-12-31, or a gallery photo with no description or no entry in `gallery.json`. Fix it and push again. The live site stays unchanged until a build succeeds.
+The error message says what is wrong, for example a file name in `documents.json` that does not match a PDF, or a gallery photo with no description or no entry in `gallery.json`. Fix it and push again. The live site stays unchanged until a build succeeds.
 
 ## Check before you push
 ```
@@ -62,6 +59,3 @@ npm run check
 
 ## Launch checklist (later)
 - Search engines are currently told **not** to list the site. This is set in `public/_headers`. When the site is ready to be found on Google, delete the `/*` rule in that file (or the whole file), then commit and push.
-
-## Design concept preview (temporary)
-While the design is being chosen, every page has a small bar at the bottom to switch between five design concepts. Your choice is remembered in your browser. To share one concept, add `?concept=3` to any address. When a concept is chosen, ask Claude to remove the other four and the bar.

@@ -1,0 +1,8 @@
+[
+  { "title": "Approvals", "date": "[DATE]", "status": "done" },
+  { "title": "Roads and services", "date": "[DATE]", "status": "done" },
+  { "title": "Entrance and gatehouse", "date": "[DATE]", "status": "current" },
+  { "title": "Plots released", "date": "[DATE]", "status": "upcoming" },
+  { "title": "First homes", "date": "[DATE]", "status": "upcoming" },
+  { "title": "Estate complete", "date": "[DATE]", "status": "upcoming" }
+]

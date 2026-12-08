@@ -11,7 +11,7 @@ Informational website for Plett Lagoon Estate, Plettenberg Bay. Static site: no 
 - `npm run build` builds into `dist/`. `npm run check` type-checks. Run both before pushing.
 
 ## Layout
-- `src/pages/` one file per page (index, estate, gallery, developers, documents).
+- `src/pages/` one file per page (index, estate, gallery, documents). The developers and contact details live on the estate page (`#contact`); `/developers` redirects there.
 - `src/layouts/Layout.astro` shared header, navigation and footer.
 - `src/assets/gallery/` gallery photos (processed by Astro into web sizes at build time).
 - `src/data/gallery.json` order, alt text and captions for the gallery. `src/lib/gallery.ts` validates it at build time (every photo listed, alt text required). `src/components/Gallery.astro` is the grid and lightbox.
@@ -22,7 +22,7 @@ Informational website for Plett Lagoon Estate, Plettenberg Bay. Static site: no 
 
 ## Rules
 - Keep the site static. Do not add a server, database or tracking without discussing it first.
-- Documents: the PDF name in `documents.json` must match a file in `public/documents/`. Keep file names stable (for example `estate-rules.pdf`) so links never break. Update the `updated` date when replacing a file.
+- Documents: shown as a list of linked names (no dates). The PDF name in `documents.json` must match a file in `public/documents/`. Keep file names stable (for example `estate-rules.pdf`) so links never break.
 - Photos in the repo are resized copies (about 2,400 px on the long edge, JPEG, under about 1.5 MB). Full-resolution originals live in Google Drive, never in this repo.
 - Concept renders must be captioned as an architect's impression. Do not state facts (plot counts, sizes, dates, contact details) that are not confirmed; use clearly marked placeholders such as [DATE].
 - Use semantic HTML, alt text on every image, and keep layouts working at phone width.
@@ -31,11 +31,13 @@ Informational website for Plett Lagoon Estate, Plettenberg Bay. Static site: no 
 ## Search engines
 - `public/_headers` currently tells search engines not to index anything (`X-Robots-Tag: noindex`). This is deliberate while the site is unfinished. Remove the rule at launch, and only when Michael says so.
 
-## Design concepts (temporary)
-- Five design directions share one set of pages: `<html data-theme="1..5">` in `src/styles/global.css` (Tide, Off-shutter, Sandbank, Fynbos, Last light). The bar at the bottom of every page switches between them (`?concept=3` also works).
-- All five keep: full-screen home cover with slow zoom, header that turns solid on scroll, one page per section.
-- Once Michael picks one, delete the other four themes, the switcher bar and the theme bootstrap script in `Layout.astro`, and fold the chosen tokens into plain CSS. Do not let the preview scaffolding reach launch.
-- Copy and photos in the concepts are placeholders (marked with dashed `[brackets]`). Hero images in `src/assets/hero/` are copies of the AI placeholder photos.
+## Design
+- Chosen direction: **Tide** (cool light background, deep teal ink, Montserrat headings, Epilogue body). Tokens live at the top of `src/styles/global.css`.
+- Kept from the Lovable reference: full-screen home cover with slow zoom, header that turns solid on scroll, one page per section.
+- The header logo is always visible at top left, including over the home cover.
+- "Contact the developers" buttons go to `/estate#contact` (the developers section on The Estate page); "View the gallery" goes to `/gallery`.
+- Pages are being designed one at a time with Michael: Home first, then The Estate (includes the developers and contact section), Gallery, Documents.
+- Copy and photos are placeholders (dashed `[brackets]`). Hero images in `src/assets/hero/` are copies of the AI placeholder photos.
 
 ## Status
-Foundation plus design concepts for review. Visual design is not final and all current content is placeholder.
+Tide design applied to all four pages (Home, The Estate, Gallery, Documents) as a first version, awaiting wider feedback. Copy, photos and the timeline dates are still placeholders or drafts. Open items: image rights for the mood/precedent images, Home Owners Association PDF (needs a compressed copy), missing contact emails and sales office details, plot count on the site plan (up to 50 shown) versus the "41 freehold plots" copy.
