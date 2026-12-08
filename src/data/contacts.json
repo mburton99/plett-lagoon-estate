@@ -1,0 +1,16 @@
+[
+  {
+    "group": "Developers",
+    "people": [
+      { "name": "Paul Burton", "phone": "+27 83 700 8216", "email": "pbu@maynards.co.za" },
+      { "name": "Roy Perlman", "phone": null, "email": null }
+    ]
+  },
+  {
+    "group": "Estate agents",
+    "people": [
+      { "name": "Angela Baillie", "phone": "+27 83 232 6595", "email": null },
+      { "name": "Mel Glennie", "phone": "+27 83 639 5329", "email": null }
+    ]
+  }
+]
