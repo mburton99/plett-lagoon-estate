@@ -11,7 +11,8 @@ interface Props {
 const { title, description = 'Plett Lagoon Estate, Plettenberg Bay.' } = Astro.props;
 
 const nav = [
-  { href: '/estate', label: 'The Estate' },
+  { href: '/estate', label: 'Plett Lagoon Estate' },
+  { href: '/toplis-estate', label: 'Toplis Estate' },
   { href: '/gallery', label: 'Gallery' },
   { href: '/documents', label: 'Documents' },
 ];
@@ -73,9 +74,9 @@ const path = Astro.url.pathname.replace(/\/$/, '') || '/';
           <div>
             <h2>Contact</h2>
             <ul>
-              <li><span class="todo">[Phone number]</span></li>
-              <li><span class="todo">[Email address]</span></li>
-              <li><span class="todo">[Sales office address]</span></li>
+              <li>Paul Burton</li>
+              <li><a href="tel:+27837008216">+27 83 700 8216</a></li>
+              <li><a href="mailto:pbu@maynards.co.za">pbu@maynards.co.za</a></li>
             </ul>
           </div>
         </div>

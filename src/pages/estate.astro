@@ -7,6 +7,8 @@ import estateCover from '../assets/estate/estate-cover.jpg';
 import contactGroups from '../data/contacts.json';
 import sitePlan from '../assets/estate/site-plan.jpg';
 import entrance1 from '../assets/estate/entrance-1.jpg';
+import design1 from '../assets/estate/design-1.jpg';
+import design2 from '../assets/estate/design-2.jpg';
 import entrance2 from '../assets/estate/entrance-2.jpg';
 import timber from '../assets/estate/precedent/timber-cladding.jpg';
 import slate from '../assets/estate/precedent/slate-paving.jpg';
@@ -20,17 +22,15 @@ const { milestones, progress } = getTimeline();
 const planFull = await getImage({ src: sitePlan, width: 3000 });
 
 const facts = [
-  { label: 'Plots', value: '41 freehold plots' },
+  { label: 'Plots', value: '50 plots: 41 Plett Lagoon Estate, 9 Toplis Estate' },
   { label: 'Location', value: 'Poortjies, Plettenberg Bay' },
   { label: 'Security', value: '24 hour security' },
-  { label: 'Water', value: 'Direct lagoon access' },
+  { label: 'Status', value: 'Development underway' },
 ];
 
 const features = [
   'Boutique estate',
   'Exclusivity',
-  'Estate living',
-  'Seaside living',
   'Direct lagoon access',
   '24 hour security',
   'Pet friendly',
@@ -53,7 +53,7 @@ const telHref = (n: string) => 'tel:' + n.replace(/\s/g, '');
 ---
 
 <Layout title="The Estate" description="About Plett Lagoon Estate: key features, location, site plan, gate and security, building timeline and contact details.">
-  <PageHero title="The Estate" intro="41 freehold plots on the lagoon's edge in Poortjies, Plettenberg Bay." image={estateCover} position="50% 72%" />
+  <PageHero title="The Estate" intro="50 plots on the Poortjies lagoon's edge in Plettenberg Bay." image={estateCover} position="50% 62%" />
 
   <section class="band band--tight" aria-label="At a glance">
     <div class="wrap">
@@ -100,23 +100,7 @@ const telHref = (n: string) => 'tel:' + n.replace(/\s/g, '');
     </div>
   </section>
 
-  <section id="site-plan" class="band">
-    <div class="wrap">
-      <div class="section-head">
-        <h2 class="h-lg">Site plan</h2>
-        <a class="link" href={planFull.src} target="_blank" rel="noopener">Open full size</a>
-      </div>
-      <div class="plan" tabindex="0" role="region" aria-label="Site development plan, scrolls sideways on small screens">
-        <Image src={sitePlan} alt="Site development plan: numbered plots along the access road, the main entrance and gatehouse, pedestrian gates to the private nature area, and the lagoon shoreline." width={2400} loading="lazy" />
-      </div>
-      <p class="caption">
-        Site development plan by Beach Architects. House plans shown are indicative of building forms only.
-        <span class="todo">[Confirm this is the current plan before launch]</span>
-      </p>
-    </div>
-  </section>
-
-  <section id="design" class="band band--ruled">
+  <section id="design" class="band">
     <div class="wrap">
       <div class="split">
         <h2 class="h-lg">Contemporary design, natural aesthetic</h2>
@@ -125,6 +109,15 @@ const telHref = (n: string) => 'tel:' + n.replace(/\s/g, '');
           <p><span class="todo">[Design approach to be confirmed with the architects]</span></p>
         </div>
       </div>
+      <div class="pair">
+        <figure>
+          <Image src={design1} alt="Architect's impression of a white-clad house with a timber-screened upper floor, a covered lounge and a stone-paved pool terrace looking towards the sea." width={1400} loading="lazy" />
+        </figure>
+        <figure>
+          <Image src={design2} alt="Architect's impression of a house with a cantilevered upper floor and timber screens, set in a garden of proteas and succulents." width={1400} loading="lazy" />
+        </figure>
+      </div>
+      <p class="caption">House designs. Architect's impressions.</p>
       <ul class="materials">
         {
           materials.map((m) => (
@@ -141,7 +134,23 @@ const telHref = (n: string) => 'tel:' + n.replace(/\s/g, '');
     </div>
   </section>
 
-  <section id="timeline" class="band band--dark">
+  <section id="site-plan" class="band band--dark">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 class="h-lg">Site plan</h2>
+        <a class="link" href={planFull.src} target="_blank" rel="noopener">Open full size</a>
+      </div>
+      <div class="plan" tabindex="0" role="region" aria-label="Site development plan, scrolls sideways on small screens">
+        <Image src={sitePlan} alt="Site development plan: numbered plots along the access road, the main entrance and gatehouse, pedestrian gates to the private nature area, and the lagoon shoreline." width={2400} loading="lazy" />
+      </div>
+      <p class="caption">
+        Site development plan by Beach Architects. House plans shown are indicative of building forms only.
+        <span class="todo">[Confirm this is the current plan before launch]</span>
+      </p>
+    </div>
+  </section>
+
+  <section id="timeline" class="band">
     <div class="wrap">
       <div class="section-head">
         <h2 class="h-lg">Building timeline</h2>
@@ -162,7 +171,7 @@ const telHref = (n: string) => 'tel:' + n.replace(/\s/g, '');
     </div>
   </section>
 
-  <section id="contact" class="band">
+  <section id="contact" class="band band--dark">
     <div class="wrap">
       <div class="section-head">
         <h2 class="h-lg">Get in touch</h2>
@@ -174,7 +183,7 @@ const telHref = (n: string) => 'tel:' + n.replace(/\s/g, '');
             <ul class="cards">
               {g.people.map((c) => (
                 <li class="card">
-                  <h4 class="h-md">{c.name}</h4>
+                  <h4 class="h-md">{c.name}{c.firm ? ` (${c.firm})` : ''}</h4>
                   <dl>
                     <dt>Phone</dt>
                     <dd>{c.phone ? <a href={telHref(c.phone)}>{c.phone}</a> : <span class="todo">[Phone number]</span>}</dd>
