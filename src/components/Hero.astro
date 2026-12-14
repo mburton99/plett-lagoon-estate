@@ -2,7 +2,7 @@
 // Full-screen cover for the home page: slow zoom on arrival, text rises in.
 import { Image } from 'astro:assets';
 import Wordmark from './Wordmark.astro';
-import cover from '../assets/hero/sunset-lagoon-bush.jpg';
+import cover from '../assets/hero/home-cover.jpg';
 
 // Tagline supplied by Michael (draft until the developers confirm it).
 const tagline = 'Coastal living on the edge of the lagoon.';
@@ -10,7 +10,7 @@ const tagline = 'Coastal living on the edge of the lagoon.';
 
 <section class="hero" aria-labelledby="home-title">
   <div class="hero__media">
-    <Image src={cover} alt="" width={1088} loading="eager" fetchpriority="high" />
+    <Image src={cover} alt="" width={2400} loading="eager" fetchpriority="high" />
   </div>
   <div class="hero__shade"></div>
   <div class="hero__inner">

@@ -1,190 +1,333 @@
 [
   {
-    "file": "sunset-lagoon-bush.jpg",
-    "alt": "Sunset over the lagoon and sea, with dense coastal bush in the foreground and mountains on the horizon.",
-    "category": "The land"
+    "file": "aerial-grassland-houses.jpg",
+    "alt": "Aerial view of open grassland crossed by a footpath, with coastal bush, the lagoon and the houses of Plettenberg Bay beyond.",
+    "category": "Landscape"
   },
   {
-    "file": "sunset-grassland-houses.jpg",
-    "alt": "Sunset over the lagoon from open grassland, with coastal bush and white houses on the right.",
-    "category": "The land"
+    "file": "sunset-lagoon-golden-grass.jpg",
+    "alt": "Sunset over the lagoon, with open grassland and coastal bush in warm golden light.",
+    "category": "Landscape"
   },
   {
-    "file": "sunset-track-mountains.jpg",
-    "alt": "Open grassland with a sandy track leading towards the lagoon, mountains and the sunset.",
-    "category": "The land"
+    "file": "lagoon-shore-low-tide.jpg",
+    "alt": "The lagoon shore at low tide, with sandbanks, dune grass in the foreground and hills across the water.",
+    "category": "Landscape"
   },
   {
-    "file": "sunset-track-houses.jpg",
-    "alt": "Sunset over the lagoon above grassland crossed by a sandy track, with white houses on the right.",
-    "category": "The land"
+    "file": "aerial-dune-bush-tracks.jpg",
+    "alt": "Aerial view of dune bush with sandy tracks crossing at a junction and the beach along the top of the frame.",
+    "category": "Landscape"
   },
   {
-    "file": "daytime-land-lagoon-mouth.jpg",
-    "alt": "Aerial view of undeveloped grassland and coastal bush with winding tracks, the lagoon mouth and mountains beyond.",
-    "category": "The land"
+    "file": "track-golden-grass.jpg",
+    "alt": "A twin-rut track running through golden grass towards the lagoon in soft evening light.",
+    "category": "Landscape"
   },
   {
-    "file": "daytime-land-town.jpg",
-    "alt": "Aerial view of open grassland above the lagoon, with houses on the far shore under a clear blue sky.",
-    "category": "The land"
+    "file": "sunset-lagoon-white-house.jpg",
+    "alt": "Sunset over the lagoon, seen across grassland and coastal bush, with a white house at the water’s edge on the right.",
+    "category": "Landscape"
   },
   {
-    "file": "house-golden-hour.jpg",
-    "alt": "Architect's impression of a two-storey house with a copper-toned upper floor over a glass ground floor, set among coastal planting in low evening light.",
+    "file": "aerial-coastal-bush.jpg",
+    "alt": "Aerial view of dense coastal bush in warm light, with a narrow track winding through it.",
+    "category": "Landscape"
+  },
+  {
+    "file": "lagoon-through-thicket.jpg",
+    "alt": "The lagoon and distant mountains seen through dark coastal thicket in backlit evening light, with a small boat on the water.",
+    "category": "Landscape"
+  },
+  {
+    "file": "track-curving-lagoon.jpg",
+    "alt": "A sandy track curving through grassland beside coastal bush, with the lagoon and mountains in the distance.",
+    "category": "Landscape"
+  },
+  {
+    "file": "aerial-green-fields.jpg",
+    "alt": "Aerial view of open green land beside sports fields and a red-roofed building, with coastal bush in the foreground and hills behind.",
+    "category": "Landscape"
+  },
+  {
+    "file": "aerial-grassland-town.jpg",
+    "alt": "Aerial view of grassland and coastal bush in the foreground, with sports courts, buildings and wooded hills behind.",
+    "category": "Landscape"
+  },
+  {
+    "file": "grassland-track-sunset.jpg",
+    "alt": "Open grassland with a faint track running towards the lagoon and coastal bush at sunset.",
+    "category": "Landscape"
+  },
+  {
+    "file": "grassland-track-evening.jpg",
+    "alt": "Grassland with a faint track curving towards the lagoon, bordered by coastal bush in evening light.",
+    "category": "Landscape"
+  },
+  {
+    "file": "long-grass-mountains.jpg",
+    "alt": "Long golden grass and a faint track across open land, with mountains on the horizon at dusk.",
+    "category": "Landscape"
+  },
+  {
+    "file": "sunset-over-reeds.jpg",
+    "alt": "The sun setting over the lagoon above long dry grass and reeds.",
+    "category": "Landscape"
+  },
+  {
+    "file": "sunset-bush-white-house.jpg",
+    "alt": "Sunset over the lagoon beyond a band of coastal bush, with a white house at the water’s edge on the right.",
+    "category": "Landscape"
+  },
+  {
+    "file": "grassland-lagoon-haze.jpg",
+    "alt": "Open grassland and coastal bush leading to the lagoon, with mountains in the evening haze.",
+    "category": "Landscape"
+  },
+  {
+    "file": "front-golden-hour.jpg",
+    "alt": "Architect's impression of a single-storey timber-clad house with a concrete chimney and planted roof, seen from the front in golden light with the sea behind.",
     "impression": true,
-    "category": "Architect's impressions"
+    "category": "Housing designs"
   },
   {
-    "file": "house-pool-deck.jpg",
-    "alt": "Architect's impression of a timber-slatted house with hanging planters above a pool and timber deck, with the sea beyond.",
+    "file": "dusk-thicket.jpg",
+    "alt": "Architect's impression of a two-storey house with a timber-slatted upper floor and a planted roof edge, glowing at dusk behind coastal thicket.",
     "impression": true,
-    "category": "Architect's impressions"
+    "category": "Housing designs"
   },
   {
-    "file": "house-twin-wings.jpg",
-    "alt": "Architect's impression of a house in two timber-slatted wings with a flowering red tree between them, in long grass with aloes.",
+    "file": "misty-dunes.jpg",
+    "alt": "Architect's impression of a two-storey timber-clad house with hanging planting, partly hidden by dune grasses in morning mist.",
     "impression": true,
-    "category": "Architect's impressions"
+    "category": "Housing designs"
   },
   {
-    "file": "entrance-concept-1.jpg",
-    "alt": "Architect's impression of the estate entrance: a green-roofed canopy over the road, with timber screens and the estate name on the gatehouse wall.",
+    "file": "courtyard-lily-pond.jpg",
+    "alt": "Architect's impression of a courtyard with a lily pond and koi, timber screens, a concrete chimney and a glazed living space looking out to sea.",
     "impression": true,
-    "category": "Architect's impressions"
-  },
-  {
-    "file": "entrance-concept-2.jpg",
-    "alt": "Architect's impression of the entrance seen from the garden, with a planted roof, timber slats and aloes in flower.",
-    "impression": true,
-    "category": "Architect's impressions"
-  },
-  {
-    "file": "example-house.jpg",
-    "alt": "Architect's impression of an example house with timber slat cladding, a concrete chimney and a planted roof, with the sea behind.",
-    "impression": true,
-    "category": "Architect's impressions"
-  },
-  {
-    "file": "house-pool-patio.jpg",
-    "alt": "Architect's impression of a house with a planted overhang above a pool and a slate patio with white lounge chairs.",
-    "impression": true,
-    "category": "Architect's impressions"
-  },
-  {
-    "file": "terrace-fire-bowl.jpg",
-    "alt": "Architect's impression of a slate terrace with a fire bowl and lounge chairs beside a pool, under a flowering tree.",
-    "impression": true,
-    "category": "Architect's impressions"
-  },
-  {
-    "file": "house-covered-terrace.jpg",
-    "alt": "Architect's impression of a dark-clad house with a covered terrace, pool and slate patio.",
-    "impression": true,
-    "category": "Architect's impressions"
-  },
-  {
-    "file": "house-dark-wings.jpg",
-    "alt": "Architect's impression of a house in two dark-clad wings with a red flowering tree between them.",
-    "impression": true,
-    "category": "Architect's impressions"
-  },
-  {
-    "file": "house-carport-steps.jpg",
-    "alt": "Architect's impression of a street view of a house with timber screens, planted terraces, a carport and stepping-stone path.",
-    "impression": true,
-    "category": "Architect's impressions"
-  },
-  {
-    "file": "courtyard-pond.jpg",
-    "alt": "Architect's impression of a timber-screened courtyard with a lily pond and koi, with a glazed living area beyond.",
-    "impression": true,
-    "category": "Architect's impressions"
+    "category": "Housing designs"
   },
   {
     "file": "pool-green-tiles.jpg",
-    "alt": "Architect's impression of a green-tiled pool with water lilies beside a covered living terrace and sea views.",
+    "alt": "Architect's impression of a terrace with a green-tiled pool, a lily pond, timber deck and loungers below a planted concrete roof edge, with the sea beyond.",
     "impression": true,
-    "category": "Architect's impressions"
+    "category": "Housing designs"
   },
   {
-    "file": "house-dusk-planting.jpg",
-    "alt": "Architect's impression of a timber and concrete house rising above dense coastal planting at dusk.",
+    "file": "cantilever-protea-garden.jpg",
+    "alt": "Architect's impression of a two-storey house with a cantilevered upper floor, timber screens and planted edges, set in a garden of proteas and succulents.",
     "impression": true,
-    "category": "Architect's impressions"
+    "category": "Housing designs"
   },
   {
-    "file": "house-misty-dusk.jpg",
-    "alt": "Architect's impression of a house with planted terraces seen through soft evening haze and dune planting.",
+    "file": "twin-wings-flowering-tree.jpg",
+    "alt": "Architect's impression of two timber-screened wings either side of a flowering tree, with a glazed link between them, in a protea garden.",
     "impression": true,
-    "category": "Architect's impressions"
+    "category": "Housing designs"
   },
   {
-    "file": "house-protea-garden.jpg",
-    "alt": "Architect's impression of a timber house with planted balconies behind a garden of proteas and aloes.",
+    "file": "pool-deck-balcony.jpg",
+    "alt": "Architect's impression of a pool and timber deck below a cantilevered upper floor with hanging planting, looking out to sea.",
     "impression": true,
-    "category": "Architect's impressions"
+    "category": "Housing designs"
   },
   {
-    "file": "house-wings-protea.jpg",
-    "alt": "Architect's impression of a house in two timber wings with a red flowering tree, seen over a garden of proteas.",
+    "file": "white-house-pool-terrace.jpg",
+    "alt": "Architect's impression of a white-clad house with a stone-paved pool terrace, outdoor seating and a covered lounge looking out to sea.",
     "impression": true,
-    "category": "Architect's impressions"
+    "category": "Housing designs"
   },
   {
-    "file": "house-pool-cantilever.jpg",
-    "alt": "Architect's impression of a cantilevered timber-clad house above a pool, with a planted overhang.",
+    "file": "white-house-flowering-tree.jpg",
+    "alt": "Architect's impression of a white-clad house with a flowering tree, a pool and a timber-screened upper floor.",
     "impression": true,
-    "category": "Architect's impressions"
+    "category": "Housing designs"
   },
   {
-    "file": "progress-01.jpg",
-    "alt": "Aerial view of the new access road and plot roads under construction beside the sports fields, with the lagoon mouth and sea beyond.",
-    "category": "Development progress"
+    "file": "white-house-carport-dusk.jpg",
+    "alt": "Architect's impression of a white-clad house at dusk with a covered carport, a planted roof terrace and a timber fence.",
+    "impression": true,
+    "category": "Housing designs"
   },
   {
-    "file": "progress-02.jpg",
-    "alt": "Aerial view of the estate roads taking shape between the lagoon mouth and the neighbouring sports fields.",
-    "category": "Development progress"
+    "file": "cantilever-pool-loungers.jpg",
+    "alt": "Architect's impression of a house with a cantilevered upper floor and hanging planting above a pool, loungers and a stone terrace.",
+    "impression": true,
+    "category": "Housing designs"
   },
   {
-    "file": "progress-03.jpg",
-    "alt": "Aerial view of the first brick walls going up beside the new roads, with site offices and the beach in the distance.",
-    "category": "Development progress"
+    "file": "pool-stone-terrace.jpg",
+    "alt": "Architect's impression of a pool and stone-paved terrace with seating in front of a concrete wall with climbing plants, below a timber-screened upper floor.",
+    "impression": true,
+    "category": "Housing designs"
   },
   {
-    "file": "progress-04.jpg",
-    "alt": "Aerial view of the estate roads wrapping around the old farmhouse, with the lagoon and the village beyond.",
-    "category": "Development progress"
+    "file": "twin-wings-meadow.jpg",
+    "alt": "Architect's impression of two timber-screened wings either side of a flowering tree, seen across a wild meadow.",
+    "impression": true,
+    "category": "Housing designs"
   },
   {
-    "file": "progress-05.jpg",
-    "alt": "Aerial view of the paved roads curving past the old farmhouse and a stand of coastal bush.",
-    "category": "Development progress"
+    "file": "copper-upper-floor.jpg",
+    "alt": "Architect's impression of a two-storey house with a copper-toned upper floor over a glass ground floor, set in a meadow.",
+    "impression": true,
+    "category": "Housing designs"
   },
   {
-    "file": "progress-06.jpg",
-    "alt": "Aerial view of the entrance gatehouse and its curved concrete canopy under construction, with the estate roads beyond.",
-    "category": "Development progress"
+    "file": "terrace-fire-bowl.jpg",
+    "alt": "Architect's impression of a stone-paved terrace with a pool, fire bowl and outdoor seating below a copper-toned upper floor and planted roof.",
+    "impression": true,
+    "category": "Housing designs"
   },
   {
-    "file": "progress-07.jpg",
-    "alt": "Aerial view of the gatehouse canopy and the turning circle at the estate entrance during construction.",
-    "category": "Development progress"
+    "file": "copper-house-front.jpg",
+    "alt": "Architect's impression of a house with a copper-toned upper floor, a stone boundary wall, a timber fence and a planted roof.",
+    "impression": true,
+    "category": "Housing designs"
   },
   {
-    "file": "progress-08.jpg",
-    "alt": "Aerial view of the gatehouse, turning circle and a services building under construction at the entrance.",
-    "category": "Development progress"
+    "file": "dark-house-loggia-pool.jpg",
+    "alt": "Architect's impression of a dark-clad house with a covered loggia, a pool and a stone terrace, with planting above.",
+    "impression": true,
+    "category": "Housing designs"
   },
   {
-    "file": "progress-09.jpg",
-    "alt": "Aerial view of earthworks beside the entrance, with the gatehouse and the new estate roads behind.",
-    "category": "Development progress"
+    "file": "dark-house-tree-pool.jpg",
+    "alt": "Architect's impression of a dark-clad house with a flowering tree, a glass balcony and a pool terrace.",
+    "impression": true,
+    "category": "Housing designs"
   },
   {
-    "file": "progress-10.jpg",
-    "alt": "Aerial view of the entrance gatehouse, turning circle and site offices during construction.",
-    "category": "Development progress"
+    "file": "dark-twin-wings-meadow.jpg",
+    "alt": "Architect's impression of two dark-clad wings with timber screens either side of a flowering tree, seen across a meadow.",
+    "impression": true,
+    "category": "Housing designs"
+  },
+  {
+    "file": "dark-house-entrance-carport.jpg",
+    "alt": "Architect's impression of a dark-clad house with a timber entrance, a covered carport and a planted roof.",
+    "impression": true,
+    "category": "Housing designs"
+  },
+  {
+    "file": "dark-house-street-corner.jpg",
+    "alt": "Architect's impression of a dark-clad house with a flat planted roof and carport, seen from the street.",
+    "impression": true,
+    "category": "Housing designs"
+  },
+  {
+    "file": "dark-timber-house-front.jpg",
+    "alt": "Architect's impression of a dark timber-clad house with a planted terrace above the entrance and carport, and a timber fence.",
+    "impression": true,
+    "category": "Housing designs"
+  },
+  {
+    "file": "dark-house-concrete-wall.jpg",
+    "alt": "Architect's impression of a dark-clad house with a concrete garage wall, a timber fence and rooftop planting.",
+    "impression": true,
+    "category": "Housing designs"
+  },
+  {
+    "file": "front-morning-haze.jpg",
+    "alt": "Architect's impression of the front of a timber-clad single-storey house with a concrete chimney, planted roof and paved drive, in morning haze.",
+    "impression": true,
+    "category": "Housing designs"
+  },
+  {
+    "file": "front-evening-lit.jpg",
+    "alt": "Architect's impression of the front of a timber-clad single-storey house with a concrete chimney, with warm light glowing from the entrance in the evening.",
+    "impression": true,
+    "category": "Housing designs"
+  },
+  {
+    "file": "boardwalk-dunes.jpg",
+    "alt": "A timber boardwalk winding through dune grass towards the sea under a pale sky.",
+    "category": "Estate lifestyle"
+  },
+  {
+    "file": "sand-dollar-beach.jpg",
+    "alt": "A sand dollar shell on a wide beach, with breaking waves and a headland in the distance.",
+    "category": "Estate lifestyle"
+  },
+  {
+    "file": "grasses-timber-edge.jpg",
+    "alt": "Feathery grasses spilling over a curved timber edge, with dark trees behind.",
+    "category": "Estate lifestyle"
+  },
+  {
+    "file": "stone-gravel-timber.jpg",
+    "alt": "Pale stone slab beside pebble gravel, a timber deck edge and tufts of ornamental grass.",
+    "category": "Estate lifestyle"
+  },
+  {
+    "file": "timber-cladding.jpg",
+    "alt": "Weathered vertical timber cladding above gravel and a strip of lawn.",
+    "category": "Estate lifestyle"
+  },
+  {
+    "file": "slate-paving.jpg",
+    "alt": "Irregular dark slate paving with pale mortar joints.",
+    "category": "Estate lifestyle"
+  },
+  {
+    "file": "pale-pebbles.jpg",
+    "alt": "Smooth pale river pebbles in grey and cream.",
+    "category": "Estate lifestyle"
+  },
+  {
+    "file": "water-reflection.jpg",
+    "alt": "Dark green reflections rippling across pale blue-grey water.",
+    "category": "Estate lifestyle"
+  },
+  {
+    "file": "water-lilies.jpg",
+    "alt": "Water lilies floating on clear, rippling water.",
+    "category": "Estate lifestyle"
+  },
+  {
+    "file": "roads-lagoon-mouth.jpg",
+    "alt": "Aerial view of the new estate roads laid out across the site, with the lagoon mouth, beach and sea beyond.",
+    "category": "Development underway"
+  },
+  {
+    "file": "road-through-site.jpg",
+    "alt": "Aerial view along a new road running through the site, with graded plots, coastal bush and the lagoon in the distance.",
+    "category": "Development underway"
+  },
+  {
+    "file": "first-house-brickwork.jpg",
+    "alt": "Aerial view of a house under construction in brickwork, with new estate roads and the lagoon beyond.",
+    "category": "Development underway"
+  },
+  {
+    "file": "roads-around-red-roof.jpg",
+    "alt": "Aerial view of new roads looping round an existing red-roofed house, with the sea and Plettenberg Bay beyond.",
+    "category": "Development underway"
+  },
+  {
+    "file": "roads-curving-house.jpg",
+    "alt": "Aerial view of newly laid roads curving round an existing house and trees, beside sports courts.",
+    "category": "Development underway"
+  },
+  {
+    "file": "entrance-canopy.jpg",
+    "alt": "Aerial view of the entrance and gatehouse under construction, with a curved concrete canopy and a turning circle.",
+    "category": "Development underway"
+  },
+  {
+    "file": "turning-circle-canopy.jpg",
+    "alt": "Aerial view of the gatehouse canopy and turning circle at the entrance, with work vehicles parked on the gravel.",
+    "category": "Development underway"
+  },
+  {
+    "file": "levelled-plot.jpg",
+    "alt": "Aerial view of a cleared and levelled plot beside the entrance, with the gatehouse and new roads behind.",
+    "category": "Development underway"
+  },
+  {
+    "file": "entrance-service-buildings.jpg",
+    "alt": "Aerial view of the entrance turning circle, gatehouse and service buildings under construction.",
+    "category": "Development underway"
   }
 ]
