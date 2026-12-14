@@ -91,18 +91,6 @@
     "category": "Housing designs"
   },
   {
-    "file": "dusk-thicket.jpg",
-    "alt": "Architect's impression of a two-storey house with a timber-slatted upper floor and a planted roof edge, glowing at dusk behind coastal thicket.",
-    "impression": true,
-    "category": "Housing designs"
-  },
-  {
-    "file": "misty-dunes.jpg",
-    "alt": "Architect's impression of a two-storey timber-clad house with hanging planting, partly hidden by dune grasses in morning mist.",
-    "impression": true,
-    "category": "Housing designs"
-  },
-  {
     "file": "courtyard-lily-pond.jpg",
     "alt": "Architect's impression of a courtyard with a lily pond and koi, timber screens, a concrete chimney and a glazed living space looking out to sea.",
     "impression": true,
@@ -139,6 +127,12 @@
     "category": "Housing designs"
   },
   {
+    "file": "dusk-thicket.jpg",
+    "alt": "Architect's impression of a two-storey house with a timber-slatted upper floor and a planted roof edge, glowing at dusk behind coastal thicket.",
+    "impression": true,
+    "category": "Housing designs"
+  },
+  {
     "file": "white-house-flowering-tree.jpg",
     "alt": "Architect's impression of a white-clad house with a flowering tree, a pool and a timber-screened upper floor.",
     "impression": true,
@@ -165,6 +159,12 @@
   {
     "file": "twin-wings-meadow.jpg",
     "alt": "Architect's impression of two timber-screened wings either side of a flowering tree, seen across a wild meadow.",
+    "impression": true,
+    "category": "Housing designs"
+  },
+  {
+    "file": "misty-dunes.jpg",
+    "alt": "Architect's impression of a two-storey timber-clad house with hanging planting, partly hidden by dune grasses in morning mist.",
     "impression": true,
     "category": "Housing designs"
   },
