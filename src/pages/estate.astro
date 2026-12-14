@@ -20,7 +20,7 @@ const { milestones, progress } = getTimeline();
 const planFull = await getImage({ src: sitePlan, width: 3000 });
 
 const facts = [
-  { label: 'Plots', value: '41 freehold plots' },
+  { label: 'Plots', value: '50 plots: 41 Plett Lagoon Estate, 9 Toplis Estate' },
   { label: 'Location', value: 'Poortjies, Plettenberg Bay' },
   { label: 'Security', value: '24 hour security' },
   { label: 'Water', value: 'Direct lagoon access' },
@@ -53,7 +53,7 @@ const telHref = (n: string) => 'tel:' + n.replace(/\s/g, '');
 ---
 
 <Layout title="The Estate" description="About Plett Lagoon Estate: key features, location, site plan, gate and security, building timeline and contact details.">
-  <PageHero title="The Estate" intro="41 freehold plots on the lagoon's edge in Poortjies, Plettenberg Bay." image={estateCover} position="50% 72%" />
+  <PageHero title="The Estate" intro="50 plots on the lagoon's edge in Poortjies, Plettenberg Bay." image={estateCover} position="50% 72%" />
 
   <section class="band band--tight" aria-label="At a glance">
     <div class="wrap">

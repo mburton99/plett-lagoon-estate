@@ -1,0 +1,47 @@
+---
+import Layout from '../layouts/Layout.astro';
+import PageHero from '../components/PageHero.astro';
+import cover from '../assets/estate/toplis-cover.jpg';
+
+// Draft page. Paul Burton asked for an information page for the nine Toplis plots, because their
+// design guidelines differ from the other 41. Anything in [brackets] is not confirmed yet.
+---
+
+<Layout title="Toplis Estate" description="Information for the nine Toplis Estate plots within Plett Lagoon Estate, Plettenberg Bay.">
+  <PageHero title="Toplis Estate" intro="Nine plots within Plett Lagoon Estate." image={cover} position="50% 60%" />
+
+  <section class="band">
+    <div class="wrap split">
+      <h2 class="h-lg">Part of Plett Lagoon Estate</h2>
+      <div class="stack prose">
+        <p class="lede">
+          Plett Lagoon Estate has 50 plots in total. 41 are developed by Plett Lagoon Estate and 9 by Toplis. All 50 fall under the Plett Lagoon Estate name.
+        </p>
+        <p>
+          The Toplis plots have their own design guidelines, which differ from those for the other 41 plots. This page holds the information that applies to them.
+        </p>
+        <p><span class="todo">[Toplis Estate introduction and plot details to be supplied]</span></p>
+      </div>
+    </div>
+  </section>
+
+  <section id="guidelines" class="band band--ruled">
+    <div class="wrap split">
+      <h2 class="h-lg">Design guidelines</h2>
+      <div class="stack prose">
+        <p class="lede">The Toplis plots follow their own design guidelines.</p>
+        <p><span class="todo">[Toplis design guidelines and any Toplis-specific documents to be supplied]</span></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="band band--ruled">
+    <div class="wrap split">
+      <h2 class="h-lg">Questions about the Toplis plots?</h2>
+      <div class="stack prose">
+        <p class="lede">Speak to the developers about the plots, the building process and viewings.</p>
+        <p><a class="link" href="/estate#contact">Contact the developers</a></p>
+      </div>
+    </div>
+  </section>
+</Layout>
