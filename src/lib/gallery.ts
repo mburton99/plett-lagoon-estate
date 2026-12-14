@@ -15,6 +15,8 @@ export interface GalleryEntry {
   caption?: string;
   /** Set to true for architect's renders, so they are labelled "Architect's impression". */
   impression?: boolean;
+  /** Optional heading to group photos under, for example "The land". Groups appear in the order they first show up. */
+  category?: string;
 }
 
 export interface GalleryItem extends GalleryEntry {
@@ -65,4 +67,19 @@ export function getGallery(): GalleryItem[] {
   }
 
   return items;
+}
+
+export interface GalleryGroup {
+  title: string;
+  items: GalleryItem[];
+}
+
+/** The same photos, gathered under their category headings in the order they appear in gallery.json. */
+export function groupGallery(items: GalleryItem[]): GalleryGroup[] {
+  const groups = new Map<string, GalleryItem[]>();
+  for (const item of items) {
+    const key = item.category?.trim() ?? '';
+    groups.set(key, [...(groups.get(key) ?? []), item]);
+  }
+  return [...groups].map(([title, list]) => ({ title, items: list }));
 }
