@@ -541,7 +541,7 @@ a {
 }
 .page-hero__inner h1 {
   font-size: clamp(2.5rem, 6.4vw, 6rem);
-  max-width: 14ch;
+  max-width: 24ch;
 }
 .page-hero__inner p {
   margin-top: 20px;
@@ -562,6 +562,12 @@ a {
 @media (min-width: 56rem) {
   .split {
     grid-template-columns: 1fr 1.25fr;
+  }
+  .split--solo {
+    grid-template-columns: 1fr;
+  }
+  .split--solo .h-lg {
+    font-size: clamp(2rem, 3.6vw, 3.4rem);
   }
   .split--even {
     grid-template-columns: 1fr 1fr;
@@ -1151,7 +1157,12 @@ a {
   margin-bottom: 20px;
 }
 .contact-group .cards {
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr));
+  grid-template-columns: 1fr;
+}
+@media (min-width: 40rem) {
+  .contact-group .cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
 }
 .card dd a {
   text-decoration: underline;
