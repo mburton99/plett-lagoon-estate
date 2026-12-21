@@ -1,26 +1,11 @@
 [
   {
-    "group": "Developers",
+    "group": "Developers representative",
     "people": [
       {
         "name": "Paul Burton",
         "phone": "+27 83 700 8216",
         "email": "pbu@maynards.co.za"
-      },
-      {
-        "name": "Roy Perlman",
-        "phone": null,
-        "email": null
-      },
-      {
-        "name": "Pierre du Preez",
-        "phone": null,
-        "email": null
-      },
-      {
-        "name": "Jonathan Ackerman",
-        "phone": null,
-        "email": null
       }
     ]
   },
@@ -38,6 +23,24 @@
         "phone": "+27 83 639 5329",
         "email": "Mel.glennie@pamgolding.co.za",
         "firm": "Pam Golding"
+      },
+      {
+        "name": "Sally Searle",
+        "phone": "+27 82 828 8929",
+        "email": "sally@meridianrealty.co.za",
+        "firm": "Meridian"
+      },
+      {
+        "name": "Alet Ollemans",
+        "phone": "+27 83 657 5678",
+        "email": "alet@seeff.com",
+        "firm": "Seeff"
+      },
+      {
+        "name": "Hein Pretorius",
+        "phone": "+27 83 701 3159",
+        "email": "hein.sir@plettenbergbay.com",
+        "firm": "Sotheby's"
       }
     ]
   }

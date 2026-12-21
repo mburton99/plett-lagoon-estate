@@ -22,9 +22,10 @@ const { milestones, progress } = getTimeline();
 const planFull = await getImage({ src: sitePlan, width: 3000 });
 
 const facts = [
-  { label: 'Plots', value: '50 plots: 41 Plett Lagoon Estate, 9 Toplis Estate' },
+  { label: 'Total plots', value: '50' },
+  { label: 'Land', value: 'About 10 hectares' },
+  { label: 'Conservation zone', value: 'About 10 hectares of coastal thicket' },
   { label: 'Location', value: 'Poortjies, Plettenberg Bay' },
-  { label: 'Security', value: '24 hour security' },
   { label: 'Status', value: 'Development underway' },
 ];
 
@@ -52,8 +53,8 @@ const materials = [
 const telHref = (n: string) => 'tel:' + n.replace(/\s/g, '');
 ---
 
-<Layout title="The Estate" description="About Plett Lagoon Estate: key features, location, site plan, gate and security, building timeline and contact details.">
-  <PageHero title="Plett Lagoon Estate" intro="50 plots on the Poortjies lagoon's edge in Plettenberg Bay." image={estateCover} position="50% 62%" />
+<Layout title="Estate Information" description="Estate information for Plett Lagoon Estate: the land and conservation zone, key features, site plan, gate and security, development milestones and contact details.">
+  <PageHero title="Estate Information" intro="50 plots on the Poortjies lagoon's edge in Plettenberg Bay." image={estateCover} position="50% 62%" />
 
   <section class="band band--tight" aria-label="At a glance">
     <div class="wrap">
@@ -67,6 +68,23 @@ const telHref = (n: string) => 'tel:' + n.replace(/\s/g, '');
           ))
         }
       </dl>
+    </div>
+  </section>
+
+  <section id="about" class="band band--tight-top">
+    <div class="wrap split">
+      <h2 class="h-lg">An estate of 50 plots</h2>
+      <div class="stack prose">
+        <p class="lede">
+          The estate is made up of 50 plots, spread over approximately 10 hectares of land. The coastal thicket, a conservation zone, also measures about 10 hectares.
+        </p>
+        <p>
+          The conservation zone vests in the home owners association and is permanently protected by its "Private Open Space" zoning, for the ownership and enjoyment of residents.
+        </p>
+        <p>
+          41 of the plots are marketed by Plett Lagoon Estate and the other 9 by Toplis Estate.
+        </p>
+      </div>
     </div>
   </section>
 
@@ -143,8 +161,7 @@ const telHref = (n: string) => 'tel:' + n.replace(/\s/g, '');
   <section id="timeline" class="band">
     <div class="wrap">
       <div class="section-head">
-        <h2 class="h-lg">Building timeline</h2>
-        <p class="small"><span class="todo">[Milestones, dates and progress to be confirmed]</span></p>
+        <h2 class="h-lg">Development milestones</h2>
       </div>
       <ol class="timeline" style={`--n:${milestones.length};--p:${progress}`}>
         {
