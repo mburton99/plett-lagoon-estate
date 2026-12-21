@@ -8,7 +8,7 @@ export default defineConfig({
   // 'static' means every page is built to plain HTML at build time. No server needed.
   output: 'static',
   // The old Developers page now lives on The Estate page.
-  redirects: { '/developers': '/estate#contact' },
+  redirects: { '/developers': '/estate#contact', '/toplis-estate': '/estate' },
   vite: {
     plugins: [tailwindcss()],
   },

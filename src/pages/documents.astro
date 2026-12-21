@@ -7,7 +7,7 @@ import hero from '../assets/estate/documents-cover.jpg';
 const documents = getDocuments();
 ---
 
-<Layout title="Documents" description="Download the estate rules, building rules, architectural guidelines and plots masterplan for Plett Lagoon Estate.">
+<Layout title="Documents" description="Download the estate rules, building rules, architectural guidelines, plots masterplan and more for Plett Lagoon Estate.">
   <PageHero title="Documents" intro="Site plan, estate rules, building guidelines and more." image={hero} position="50% 38%" />
 
   <section class="band">
@@ -16,7 +16,7 @@ const documents = getDocuments();
         {
           documents.map((doc) => (
             <li>
-              <a href={doc.url} download>{doc.title}</a>
+              {doc.url ? <a href={doc.url} download>{doc.title}</a> : <span>{doc.title} <span class="todo">[to be added]</span></span>}
             </li>
           ))
         }

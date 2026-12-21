@@ -1,8 +1,37 @@
 [
-  { "title": "Approvals", "date": "[DATE]", "status": "done" },
-  { "title": "Roads and services", "date": "[DATE]", "status": "done" },
-  { "title": "Entrance and gatehouse", "date": "[DATE]", "status": "current" },
-  { "title": "Plots released", "date": "[DATE]", "status": "upcoming" },
-  { "title": "First homes", "date": "[DATE]", "status": "upcoming" },
-  { "title": "Estate complete", "date": "[DATE]", "status": "upcoming" }
+  {
+    "title": "Commencement: EIA and town planning",
+    "date": "January 2022",
+    "status": "done"
+  },
+  {
+    "title": "Roads and services",
+    "date": "July 2026",
+    "status": "done"
+  },
+  {
+    "title": "Entrance and gatehouse",
+    "date": "November 2026",
+    "status": "done"
+  },
+  {
+    "title": "Final approvals",
+    "date": "December 2026",
+    "status": "done"
+  },
+  {
+    "title": "First plots transferred",
+    "date": "est. March 2027",
+    "status": "upcoming"
+  },
+  {
+    "title": "First homes completed",
+    "date": "est. March 2028",
+    "status": "upcoming"
+  },
+  {
+    "title": "Estate complete",
+    "date": "est. December 2029",
+    "status": "upcoming"
+  }
 ]

@@ -2,87 +2,87 @@
   {
     "file": "aerial-grassland-houses.jpg",
     "alt": "Aerial view of open grassland crossed by a footpath, with coastal bush, the lagoon and the houses of Plettenberg Bay beyond.",
-    "category": "Landscape"
+    "category": "Original landscape"
   },
   {
     "file": "sunset-lagoon-golden-grass.jpg",
     "alt": "Sunset over the lagoon, with open grassland and coastal bush in warm golden light.",
-    "category": "Landscape"
+    "category": "Original landscape"
   },
   {
     "file": "lagoon-shore-low-tide.jpg",
     "alt": "The lagoon shore at low tide, with sandbanks, dune grass in the foreground and hills across the water.",
-    "category": "Landscape"
+    "category": "Original landscape"
   },
   {
     "file": "aerial-dune-bush-tracks.jpg",
     "alt": "Aerial view of dune bush with sandy tracks crossing at a junction and the beach along the top of the frame.",
-    "category": "Landscape"
+    "category": "Original landscape"
   },
   {
     "file": "track-golden-grass.jpg",
     "alt": "A twin-rut track running through golden grass towards the lagoon in soft evening light.",
-    "category": "Landscape"
+    "category": "Original landscape"
   },
   {
     "file": "sunset-lagoon-white-house.jpg",
     "alt": "Sunset over the lagoon, seen across grassland and coastal bush, with a white house at the water’s edge on the right.",
-    "category": "Landscape"
+    "category": "Original landscape"
   },
   {
     "file": "aerial-coastal-bush.jpg",
     "alt": "Aerial view of dense coastal bush in warm light, with a narrow track winding through it.",
-    "category": "Landscape"
+    "category": "Original landscape"
   },
   {
     "file": "lagoon-through-thicket.jpg",
     "alt": "The lagoon and distant mountains seen through dark coastal thicket in backlit evening light, with a small boat on the water.",
-    "category": "Landscape"
+    "category": "Original landscape"
   },
   {
     "file": "track-curving-lagoon.jpg",
     "alt": "A sandy track curving through grassland beside coastal bush, with the lagoon and mountains in the distance.",
-    "category": "Landscape"
+    "category": "Original landscape"
   },
   {
     "file": "aerial-green-fields.jpg",
     "alt": "Aerial view of open green land beside sports fields and a red-roofed building, with coastal bush in the foreground and hills behind.",
-    "category": "Landscape"
+    "category": "Original landscape"
   },
   {
     "file": "aerial-grassland-town.jpg",
     "alt": "Aerial view of grassland and coastal bush in the foreground, with sports courts, buildings and wooded hills behind.",
-    "category": "Landscape"
+    "category": "Original landscape"
   },
   {
     "file": "grassland-track-sunset.jpg",
     "alt": "Open grassland with a faint track running towards the lagoon and coastal bush at sunset.",
-    "category": "Landscape"
+    "category": "Original landscape"
   },
   {
     "file": "grassland-track-evening.jpg",
     "alt": "Grassland with a faint track curving towards the lagoon, bordered by coastal bush in evening light.",
-    "category": "Landscape"
+    "category": "Original landscape"
   },
   {
     "file": "long-grass-mountains.jpg",
     "alt": "Long golden grass and a faint track across open land, with mountains on the horizon at dusk.",
-    "category": "Landscape"
+    "category": "Original landscape"
   },
   {
     "file": "sunset-over-reeds.jpg",
     "alt": "The sun setting over the lagoon above long dry grass and reeds.",
-    "category": "Landscape"
+    "category": "Original landscape"
   },
   {
     "file": "sunset-bush-white-house.jpg",
     "alt": "Sunset over the lagoon beyond a band of coastal bush, with a white house at the water’s edge on the right.",
-    "category": "Landscape"
+    "category": "Original landscape"
   },
   {
     "file": "grassland-lagoon-haze.jpg",
     "alt": "Open grassland and coastal bush leading to the lagoon, with mountains in the evening haze.",
-    "category": "Landscape"
+    "category": "Original landscape"
   },
   {
     "file": "front-golden-hour.jpg",
@@ -231,12 +231,6 @@
   {
     "file": "front-morning-haze.jpg",
     "alt": "Architect's impression of the front of a timber-clad single-storey house with a concrete chimney, planted roof and paved drive, in morning haze.",
-    "impression": true,
-    "category": "Housing designs"
-  },
-  {
-    "file": "front-evening-lit.jpg",
-    "alt": "Architect's impression of the front of a timber-clad single-storey house with a concrete chimney, with warm light glowing from the entrance in the evening.",
     "impression": true,
     "category": "Housing designs"
   },
