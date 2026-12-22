@@ -23,9 +23,9 @@ const planFull = await getImage({ src: sitePlan, width: 3000 });
 
 const facts = [
   { label: 'Total plots', value: '50' },
-  { label: 'Land', value: 'About 10 hectares' },
-  { label: 'Conservation zone', value: 'About 10 hectares of coastal thicket' },
-  { label: 'Location', value: 'Poortjies, Plettenberg Bay' },
+  { label: 'Land', value: '10 hectares' },
+  { label: 'Conservation zone', value: '10 hectares of coastal thicket' },
+  { label: 'Address', value: '1 Cuthbert Close, Poortjies, Plettenberg Bay, 6600' },
   { label: 'Status', value: 'Development underway' },
 ];
 
@@ -73,16 +73,18 @@ const telHref = (n: string) => 'tel:' + n.replace(/\s/g, '');
 
   <section id="about" class="band band--tight-top">
     <div class="wrap split">
-      <h2 class="h-lg">An estate of 50 plots</h2>
+      <h2 class="h-lg">The estate</h2>
       <div class="stack prose">
         <p class="lede">
-          The estate is made up of 50 plots, spread over approximately 10 hectares of land. The coastal thicket, a conservation zone, also measures about 10 hectares.
+          Plett Lagoon Estate sits on the edge of the Poortjies lagoon in Plettenberg Bay, in and among some of Plett's beautiful coastal thicket. Fifty plots share about 10 hectares of land, and the same amount again is kept as thicket for residents to enjoy.
         </p>
+        <h3>Who is selling the plots</h3>
         <p>
-          The conservation zone vests in the home owners association and is permanently protected by its "Private Open Space" zoning, for the ownership and enjoyment of residents.
+          The whole development is Plett Lagoon Estate. The plots within it are marketed in two groups: 41 by Plett Lagoon Estate and the other 9 by Toplis Estate. Whichever group a plot belongs to, it is part of the same estate.
         </p>
+        <h3>The conservation zone</h3>
         <p>
-          41 of the plots are marketed by Plett Lagoon Estate and the other 9 by Toplis Estate.
+          The coastal thicket is a conservation zone of 10 hectares. It vests in the home owners association and is permanently protected by its "Private Open Space" zoning, for the ownership and enjoyment of residents.
         </p>
       </div>
     </div>
