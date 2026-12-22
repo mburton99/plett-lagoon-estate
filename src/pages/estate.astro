@@ -3,7 +3,6 @@ import { Image, getImage } from 'astro:assets';
 import Layout from '../layouts/Layout.astro';
 import PageHero from '../components/PageHero.astro';
 import { getTimeline } from '../lib/timeline';
-import estateCover from '../assets/estate/estate-cover.jpg';
 import contactGroups from '../data/contacts.json';
 import sitePlan from '../assets/estate/site-plan.jpg';
 import entrance1 from '../assets/estate/entrance-1.jpg';
@@ -54,7 +53,7 @@ const telHref = (n: string) => 'tel:' + n.replace(/\s/g, '');
 ---
 
 <Layout title="Estate Information" description="Estate information for Plett Lagoon Estate: the land and conservation zone, key features, site plan, gate and security, development milestones and contact details.">
-  <PageHero title="Estate Information" intro="50 plots on the Poortjies lagoon's edge in Plettenberg Bay." image={estateCover} position="50% 62%" />
+  <PageHero title="Estate Information" intro="50 plots on the Poortjies lagoon's edge in Plettenberg Bay." image={entrance1} position="50% 50%" />
 
   <section class="band band--tight" aria-label="At a glance">
     <div class="wrap">
