@@ -25,6 +25,12 @@ const path = Astro.url.pathname.replace(/\/$/, '') || '/';
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="description" content={description} />
     <link rel="icon" type="image/png" href="/favicon.png" />
+    <link rel="canonical" href={new URL(Astro.url.pathname, Astro.site)} />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Plett Lagoon Estate" />
+    <meta property="og:title" content={title === 'Home' ? 'Plett Lagoon Estate' : `${title} | Plett Lagoon Estate`} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={new URL(Astro.url.pathname, Astro.site)} />
     <title>{title === 'Home' ? 'Plett Lagoon Estate' : `${title} | Plett Lagoon Estate`}</title>
   </head>
   <body>

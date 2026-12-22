@@ -29,7 +29,7 @@ Informational website for Plett Lagoon Estate, Plettenberg Bay. Static site: no 
 - Work on a branch and open a pull request for anything beyond a small content change.
 
 ## Search engines
-- `public/_headers` currently tells search engines not to index anything (`X-Robots-Tag: noindex`). This is deliberate while the site is unfinished. Remove the rule at launch, and only when Michael says so.
+- The site is live at https://plettlagoonestate.com and indexable (the `noindex` header was removed at launch on Michael's go-ahead, 22 Dec). `@astrojs/sitemap` writes `sitemap-index.xml`; `public/robots.txt` points to it. Canonical and Open Graph tags are set in `Layout.astro`. `www` redirects to the plain domain via a Cloudflare redirect rule.
 
 ## Design
 - Chosen direction: **Tide** (cool light background, deep teal ink, Montserrat headings, Epilogue body). Tokens live at the top of `src/styles/global.css`.
